@@ -4,4 +4,7 @@ This is a UICollectionViewLayout that reproduce the iOS Safari tabs experience,
 just use SafariCollectionViewLayout in your UICollectionView and subclass your cells from SafariCollectionViewCell!
 
 ### Installation
-* Via cocoapods:  `pod 'SafariLayout'`
+* Via cocoapods:  
+```ruby 
+pod 'SafariLayout'
+```
