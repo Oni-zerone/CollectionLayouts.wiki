@@ -9,7 +9,8 @@ pod 'StoriesLayout'
 ### Usage
 This is a simple layout, just initialize your `UICollectionView` with the layout:
 ```swift
-let collectionView = UICollectionView(frame: frame, collectionViewLayout: StoriesCollectionViewLayout())
+let collectionView = UICollectionView(frame: frame, 
+                                      collectionViewLayout: StoriesCollectionViewLayout())
 ```
 or set it in your xib:
 
