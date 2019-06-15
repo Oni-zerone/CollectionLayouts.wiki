@@ -17,8 +17,6 @@ or set it in your xib:
 
 Once done that, subclass your cells from `StoriesCollectionViewCell`:
 ```swift
-class MyStoriesCollectionViewCell: StoriesCollectionViewCell {
-
-}
+class MyStoriesCollectionViewCell: StoriesCollectionViewCell { }
 ```
 And you are good to go, enjoy StoriesLayout!
